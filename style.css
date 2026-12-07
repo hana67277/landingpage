@@ -1,0 +1,158 @@
+
+body{
+    margin:0;
+    
+}
+.hero{
+    background-color:#1F2937 ;
+    font-family: 'Roboto', 'Droid Sans Mono', monospace;
+}
+h3{
+    font-size:24px;
+    color:#F9FAF8 ;
+}
+h1{
+    color:#F9FAF8 ;
+    font-size: 48px;
+    font-weight: 900;
+}
+p{
+    font-size: 18px;
+    color:#E5E7EB ;
+
+}
+.bt-header{
+    background-color: #3882F6;
+    color: #E5E7EB;
+    padding: 10px 25px;
+    border-radius:10px;
+    font-size: 16px;
+    
+    
+    
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 150px;
+}
+nav{
+    color: grey;
+    display: flex;
+    gap: 10px;
+    flex-wrap: nowrap;
+    
+}
+nav a{
+    text-decoration:none;
+    color:#E5E7EB;
+    
+
+}
+.hero-main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 150px;
+    gap: 40px;
+
+   
+}
+.header-content{
+    max-width: 400px;
+}
+.hero-image{
+    height: 400px;
+    width: 700px;
+
+    background-color: beige;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    flex-shrink: 0;
+
+    
+}
+h2{
+    font-family: 'Times New Roman', Times, serif;
+    font-size:36px;
+    font-weight: 900px;
+    color: #1F2937;
+    text-align: center;
+}
+footer{
+    background-color: #1F2937;
+    color: #E5E7EB;
+    font-family:'Roboto', 'Droid Sans Mono', monospace; 
+    text-align:center;
+    padding:50px 8px;
+    
+}
+
+/* main content */
+main p{
+    color: black;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+}
+
+.card p{
+    color:grey;
+    width: 120px;
+    text-align: center;
+}
+.illustration{
+    width: 120px;
+    height: 120px;
+    border: 3px solid #3882F6;
+    border-radius: 10px;
+    
+}
+.quote{
+    background-color: #E5E7EB;
+    padding: 40px 150px;
+}
+.quote p{
+    
+    font-size: 30px;
+    color:#1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+.quote span {
+    font-size: 20px;
+    font-style: italic;
+    display: block;
+    text-align: right;
+}
+.action{
+    padding:0px 50px ;
+}
+.call-action{
+    background-color: #3882F6;
+    color: #E5E7EB;
+    padding: 30px 60px;
+    margin: 50px 85px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.call-action p {
+    color: #F9FAF8;
+
+}
+.bt-action{
+   padding: 10px 25px;
+   border:2px  solid #F9FAF8;
+   font-size: 16px;
+   border-radius: 10px;
+   color: #E5E7EB;
+   background-color: #3882F6;
+  
+}
